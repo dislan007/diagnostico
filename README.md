@@ -2,8 +2,8 @@ El objetivo es poder diagnosticar a traves de una serie de preguntas si un
 paciente padece de Dengue o Chikungunya, también se incluye tratamiento
 para una posible recuperación.
 
-Para ejecutar el programa, escriba "diagnostico(Nombre del Paciente)", luego
-resoonda serie de preguntas fon "s." en casi de que ai tenga el síntoma o "n."
+Para ejecutar el programa, escriba "diagnostico(Nombre del Paciente).", luego
+responda la serie de preguntas con "s." en caso de que si tenga el síntoma o "n."
 en caso de que no lo tenga.
 
 Fuente:
